@@ -19,7 +19,7 @@ GitHub: https://github.com/moraisrmaria
    - Repositório: https://github.com/moraisrmaria/crud-react
 
 4. JavaScript Puro + Web Services + API IBGE 
-   - Site: *(colar link assim que publicar)*
+   - Site: https://javascript-api-ibge.netlify.app/
    - Repositório: https://github.com/moraisrmaria/javascript-api-ibge
 
 5. React + Web Services + API IBGE 
