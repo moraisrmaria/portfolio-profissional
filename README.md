@@ -15,7 +15,7 @@ GitHub: https://github.com/moraisrmaria
    - Repositório: https://github.com/moraisrmaria/eventos-javascript-tabuada
 
 3. CRUD com React 
-   - Site: *(colar link assim que publicar)*
+   - Site: https://crud-react-q2y6.netlify.app/
    - Repositório: https://github.com/moraisrmaria/crud-react
 
 4. JavaScript Puro + Web Services + API IBGE 
