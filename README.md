@@ -14,14 +14,14 @@ GitHub: https://github.com/moraisrmaria
    - Site: *(colar link assim que publicar)*
    - Repositório: https://github.com/moraisrmaria/eventos-javascript-tabuada
 
-3. CRUD com React *(a ser lançado)*
+3. CRUD com React 
    - Site: *(colar link assim que publicar)*
    - Repositório: https://github.com/moraisrmaria/crud-react
 
-4. JavaScript Puro + Web Services + API IBGE *(a ser lançado)*
+4. JavaScript Puro + Web Services + API IBGE 
    - Site: *(colar link assim que publicar)*
    - Repositório: https://github.com/moraisrmaria/javascript-api-ibge
 
-5. React + Web Services + API IBGE *(a ser lançado)*
+5. React + Web Services + API IBGE 
    - Site: *(colar link assim que publicar)*
    - Repositório: https://github.com/moraisrmaria/react-api-ibge
