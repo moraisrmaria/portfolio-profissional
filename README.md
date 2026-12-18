@@ -23,5 +23,5 @@ GitHub: https://github.com/moraisrmaria
    - Repositório: https://github.com/moraisrmaria/javascript-api-ibge
 
 5. React + Web Services + API IBGE 
-   - Site: *(colar link assim que publicar)*
+   - Site: https://react-api-ibge.netlify.app/
    - Repositório: https://github.com/moraisrmaria/react-api-ibge
